@@ -1237,6 +1237,26 @@ body.scrolled .top-bar{
   box-shadow: 0 18px 38px rgba(0, 0, 0, 0.28);
 }
 
+.collection-page .photo-placeholder{
+  display: grid;
+  place-items: center;
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 120px;
+  margin: 0;
+  padding: 16px;
+  border: 1px dashed rgba(141, 197, 255, 0.38);
+  border-radius: 18px;
+  background: linear-gradient(145deg, rgba(76, 201, 255, 0.1), rgba(7, 17, 31, 0.36));
+  color: #cfe7ff;
+  text-align: center;
+  font-weight: 600;
+}
+
+.collection-page.gallery-view .photo-placeholder{
+  aspect-ratio: 4 / 5;
+}
+
 .collection-page .player-info,
 .collection-page .extra-info,
 .collection-page .collectible-info,
