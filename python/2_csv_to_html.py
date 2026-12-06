@@ -426,6 +426,11 @@ for row in rows:
             <div class="photo-row">
     """
 
+    if not images:
+        html_content += """
+                <p class="photo-placeholder">Picture will be added later</p>
+        """
+
     for image_index, image in enumerate(images, start=1):
         alt_parts = [shirt_team, shirt_season, shirt_type, "shirt"]
         if shirt_player:
